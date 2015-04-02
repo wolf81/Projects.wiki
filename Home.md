@@ -1,2 +1,1 @@
-Welcome to the Projects wiki!
 I cant post an issue so i am trying to post it in here I am getting a clang error. I am new to oxs devlopment and hav esearched high and low but cannot figure it our. I am on 10.10 and the newest xcode the error is "clang: error: linker command failed with exit code 1 (use -v to see invocation)" Please help! 
